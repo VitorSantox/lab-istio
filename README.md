@@ -128,15 +128,15 @@ lab-istio/
 | `k8s/api/namespace.yaml` | Namespace `lab-api` with Istio sidecar injection enabled |
 | `k8s/api/deployment.yaml` | Test API: httpbin Deployment (1 replica) + Service on port 8000 |
 | `k8s/api/gateway.yaml` | Istio Gateway (port 80) + VirtualService routing `/` to httpbin |
-| `k8s/README.md` | Empty placeholder — the manifests now live in `k8s/api/` |
-| `grafana/README.md` | Empty placeholder — observability dashboards not added yet |
-| `pipeline/README.md` | Empty placeholder — CI/CD pipeline not added yet |
+| `k8s/README.md` | Summary of the Kubernetes/Istio manifests in `k8s/api/` |
+| `grafana/README.md` | What Grafana is and why we test it in this lab (in progress) |
+| `pipeline/README.md` | CI/CD pipeline summary (in progress) |
 | `config_seguranca/credential.txt` | Template with empty `ARM_*` variable names (no secrets) |
-| `config_seguranca/README.md` | Empty placeholder |
+| `config_seguranca/README.md` | DevSecOps study points to apply in this lab |
 
 ### Status
 
-Educational lab, in progress. Infrastructure + Istio + test API are in place. `grafana/`, `pipeline/` and `stg/` are still being structured.
+Educational and experimentation lab, in progress. Adjustments and extensions are welcome. Infrastructure + Istio + test API are in place. `grafana/`, `pipeline/` and `stg/` are still being structured.
 
 ### Author
 
@@ -268,15 +268,15 @@ lab-istio/
 | `k8s/api/namespace.yaml` | Namespace `lab-api` com injeção de sidecar do Istio ativada |
 | `k8s/api/deployment.yaml` | API de teste: Deployment httpbin (1 réplica) + Service na porta 8000 |
 | `k8s/api/gateway.yaml` | Gateway Istio (porta 80) + VirtualService roteando `/` para o httpbin |
-| `k8s/README.md` | Placeholder vazio — os manifestos agora estão em `k8s/api/` |
-| `grafana/README.md` | Placeholder vazio — dashboards de observabilidade ainda não adicionados |
-| `pipeline/README.md` | Placeholder vazio — pipeline de CI/CD ainda não adicionada |
+| `k8s/README.md` | Resumo dos manifestos Kubernetes/Istio em `k8s/api/` |
+| `grafana/README.md` | O que é o Grafana e por que testamos no lab (em construção) |
+| `pipeline/README.md` | Resumo da pipeline de CI/CD (em construção) |
 | `config_seguranca/credential.txt` | Template com nomes vazios das variáveis `ARM_*` (sem segredos) |
-| `config_seguranca/README.md` | Placeholder vazio |
+| `config_seguranca/README.md` | Pontos de DevSecOps para estudar e aplicar no lab |
 
 ### Status
 
-Lab educacional, em evolução. Infra + Istio + API de teste estão no lugar. `grafana/`, `pipeline/` e `stg/` ainda estão em estruturação.
+Lab educacional e de experimentação, em evolução. Ajustes e extensões são bem-vindos. Infra + Istio + API de teste estão no lugar. `grafana/`, `pipeline/` e `stg/` ainda estão em estruturação.
 
 ### Autor
 
